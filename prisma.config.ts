@@ -11,6 +11,6 @@ export default defineConfig({
   },
   engine: "classic",
   datasource: {
-    url: env("AUTHDB_URL"),
+    url: process.env.AUTHDB_URL!,
   },
 });
